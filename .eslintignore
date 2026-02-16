@@ -1,0 +1,36 @@
+# Dependencies
+node_modules
+.next
+out
+dist
+build
+.cache
+
+# Fichiers de configuration
+*.yaml
+*.yml
+*.toml
+*.json
+
+# Fichiers de lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Fichiers d'environnement
+.env*
+
+# Fichiers de couverture
+coverage
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.sublime-*
+
+# Fichiers générés
+.next
+out
+*.d.ts
