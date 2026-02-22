@@ -73,15 +73,14 @@ const nextConfig = {
     },
   },
   
-  // Configuration pour la régénération statique incrémentielle (ISR)
-  experimental: {
-    // Activer les optimisations de police
-    optimizeFonts: true,
-    // Activer les optimisations d'images
-    optimizeCss: true,
-    // Activer la restauration du défilement
-    scrollRestoration: true,
-  },
+  // Activer l'optimisation des polices
+  optimizeFonts: true,
+  
+  // Activer l'optimisation CSS
+  optimizeCss: true,
+  
+  // Activer la restauration du défilement
+  scrollRestoration: true,
   
   // Configuration pour la compression des fichiers statiques
   compress: true,
